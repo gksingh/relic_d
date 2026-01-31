@@ -1,0 +1,1347 @@
+2026-01-16T15:02:52,488+0530 [15988 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T15:02:52,488+0530 [15988 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T15:02:52,489+0530 [15988 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T15:02:52,489+0530 [15988 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T15:02:52,489+0530 [15988 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T15:02:52,491+0530 [15988 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T15:02:54,332+0530 [15988 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T15:02:59,175+0530 [15988 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T15:02:59,185+0530 [15988 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T15:02:59,965+0530 [15988 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T15:03:00,484+0530 [15988 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T15:03:00,495+0530 [15988 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T15:03:00,496+0530 [15988 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T15:03:00,498+0530 [15988 1] com.newrelic INFO: Premain startup complete in 9,689ms
+2026-01-16T15:03:00,504+0530 [15988 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T15:03:11,622+0530 [15988 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T15:03:16,728+0530 [15988 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T15:04:44,774+0530 [9204 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T15:04:44,775+0530 [9204 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T15:04:44,776+0530 [9204 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T15:04:44,776+0530 [9204 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T15:04:44,777+0530 [9204 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T15:04:44,777+0530 [9204 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T15:04:45,991+0530 [9204 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T15:04:48,638+0530 [9204 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T15:04:48,647+0530 [9204 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T15:04:49,384+0530 [9204 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T15:04:49,736+0530 [9204 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T15:04:49,745+0530 [9204 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T15:04:49,745+0530 [9204 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T15:04:49,746+0530 [9204 1] com.newrelic INFO: Premain startup complete in 6,687ms
+2026-01-16T15:04:49,751+0530 [9204 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T15:04:58,766+0530 [9204 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T15:05:04,824+0530 [9204 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T15:05:04,827+0530 [9204 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T15:05:06,960+0530 [9204 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T15:05:07,682+0530 [9204 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T15:05:07,683+0530 [9204 39] com.newrelic INFO: Agent run id: BZcA6MiCd5POAHPgo0AH5OZpaga8AAIBAAAnIQEAACP0AgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T15:05:07,683+0530 [9204 39] com.newrelic INFO: Agent 9204@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T15:05:07,684+0530 [9204 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T15:05:07,687+0530 [9204 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T15:05:07,687+0530 [9204 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T15:05:07,687+0530 [9204 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T15:05:07,690+0530 [9204 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T15:05:07,691+0530 [9204 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T15:05:07,691+0530 [9204 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T15:05:07,694+0530 [9204 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T15:05:07,694+0530 [9204 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T15:05:07,694+0530 [9204 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T15:05:07,706+0530 [9204 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T15:05:07,707+0530 [9204 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T15:05:07,707+0530 [9204 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T15:05:10,225+0530 [9204 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T15:05:10,226+0530 [9204 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T15:05:10,226+0530 [9204 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:08:50,220+0530 [9204 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T16:09:02,380+0530 [12932 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T16:09:02,380+0530 [12932 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T16:09:02,381+0530 [12932 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T16:09:02,381+0530 [12932 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T16:09:02,383+0530 [12932 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T16:09:02,383+0530 [12932 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T16:09:04,048+0530 [12932 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T16:09:08,209+0530 [12932 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T16:09:08,218+0530 [12932 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T16:09:09,051+0530 [12932 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T16:09:09,457+0530 [12932 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T16:09:09,467+0530 [12932 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T16:09:09,468+0530 [12932 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T16:09:09,468+0530 [12932 1] com.newrelic INFO: Premain startup complete in 9,199ms
+2026-01-16T16:09:09,472+0530 [12932 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T16:09:18,407+0530 [12932 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T16:09:24,498+0530 [12932 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T16:09:24,500+0530 [12932 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:09:25,411+0530 [12932 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T16:09:26,639+0530 [12932 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T16:09:26,639+0530 [12932 39] com.newrelic INFO: Agent run id: BepSMhXwxUBEAHPgo0AH5OZpahW8AAIBAAAnIQEAADKEAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T16:09:26,639+0530 [12932 39] com.newrelic INFO: Agent 12932@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T16:09:26,641+0530 [12932 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T16:09:26,642+0530 [12932 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:09:26,642+0530 [12932 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:09:26,643+0530 [12932 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:09:26,645+0530 [12932 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:09:26,645+0530 [12932 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:09:26,645+0530 [12932 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:09:26,647+0530 [12932 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:09:26,647+0530 [12932 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:09:26,648+0530 [12932 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:09:26,652+0530 [12932 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:09:26,652+0530 [12932 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:09:26,652+0530 [12932 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:09:27,602+0530 [12932 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T16:09:27,602+0530 [12932 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T16:09:27,603+0530 [12932 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:22:33,800+0530 [12932 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T16:23:40,959+0530 [1796 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T16:23:40,960+0530 [1796 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T16:23:40,960+0530 [1796 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T16:23:40,960+0530 [1796 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T16:23:40,960+0530 [1796 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T16:23:40,961+0530 [1796 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T16:23:42,358+0530 [1796 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T16:23:45,338+0530 [1796 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T16:23:45,367+0530 [1796 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T16:23:46,016+0530 [1796 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T16:23:46,357+0530 [1796 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T16:23:46,366+0530 [1796 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T16:23:46,367+0530 [1796 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T16:23:46,367+0530 [1796 1] com.newrelic INFO: Premain startup complete in 6,868ms
+2026-01-16T16:23:46,371+0530 [1796 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T16:23:54,942+0530 [1796 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T16:24:01,402+0530 [1796 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T16:24:01,404+0530 [1796 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:24:02,912+0530 [1796 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T16:24:04,456+0530 [1796 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T16:24:04,456+0530 [1796 39] com.newrelic INFO: Agent run id: BYhSSwfhSF6rAHPgo0AH5OZpahlAAAIBAAAnIQEAAAcEAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T16:24:04,457+0530 [1796 39] com.newrelic INFO: Agent 1796@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T16:24:04,458+0530 [1796 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T16:24:04,461+0530 [1796 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:24:04,461+0530 [1796 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:24:04,461+0530 [1796 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:24:04,464+0530 [1796 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:24:04,465+0530 [1796 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:24:04,465+0530 [1796 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:24:04,469+0530 [1796 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:24:04,469+0530 [1796 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:24:04,469+0530 [1796 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:24:04,476+0530 [1796 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:24:04,476+0530 [1796 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:24:04,476+0530 [1796 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:24:05,368+0530 [1796 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T16:24:05,368+0530 [1796 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T16:24:05,369+0530 [1796 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:42:14,969+0530 [1796 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T16:43:19,481+0530 [18568 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T16:43:19,482+0530 [18568 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T16:43:19,482+0530 [18568 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T16:43:19,482+0530 [18568 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T16:43:19,483+0530 [18568 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T16:43:19,483+0530 [18568 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T16:43:20,965+0530 [18568 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T16:43:23,804+0530 [18568 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T16:43:23,811+0530 [18568 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T16:43:24,462+0530 [18568 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T16:43:24,804+0530 [18568 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T16:43:24,815+0530 [18568 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T16:43:24,816+0530 [18568 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T16:43:24,816+0530 [18568 1] com.newrelic INFO: Premain startup complete in 6,937ms
+2026-01-16T16:43:24,821+0530 [18568 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T16:43:33,092+0530 [18568 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T16:43:34,840+0530 [18568 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T16:43:34,842+0530 [18568 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:43:36,514+0530 [18568 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T16:43:37,570+0530 [18568 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T16:43:37,570+0530 [18568 39] com.newrelic INFO: Agent run id: BZBEzW3OYtwKAHPgo0AH5OZpah20AAIBAAAnIQEAAEiIAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T16:43:37,570+0530 [18568 39] com.newrelic INFO: Agent 18568@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T16:43:37,571+0530 [18568 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T16:43:37,573+0530 [18568 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:43:37,574+0530 [18568 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:43:37,574+0530 [18568 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:43:37,576+0530 [18568 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:43:37,577+0530 [18568 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:43:37,577+0530 [18568 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:43:37,580+0530 [18568 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:43:37,580+0530 [18568 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:43:37,581+0530 [18568 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:43:37,586+0530 [18568 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:43:37,586+0530 [18568 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:43:37,586+0530 [18568 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:43:38,091+0530 [18568 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T16:43:38,091+0530 [18568 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T16:43:38,092+0530 [18568 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:53:51,618+0530 [18568 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T16:54:06,520+0530 [16840 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T16:54:06,521+0530 [16840 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T16:54:06,521+0530 [16840 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T16:54:06,522+0530 [16840 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T16:54:06,522+0530 [16840 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T16:54:06,522+0530 [16840 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T16:54:09,032+0530 [16840 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T16:54:12,421+0530 [16840 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T16:54:12,429+0530 [16840 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T16:54:13,113+0530 [16840 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T16:54:13,549+0530 [16840 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T16:54:13,603+0530 [16840 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T16:54:13,603+0530 [16840 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T16:54:13,604+0530 [16840 1] com.newrelic INFO: Premain startup complete in 10,111ms
+2026-01-16T16:54:13,609+0530 [16840 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T16:54:24,289+0530 [16840 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T16:54:28,668+0530 [16840 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T16:54:28,671+0530 [16840 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T16:54:31,907+0530 [16840 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T16:54:33,588+0530 [16840 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T16:54:33,589+0530 [16840 39] com.newrelic INFO: Agent run id: BbkKv7mP-_70AHPgo0AH5OZpaiBIAAIBAAAnIQEAAEHIAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T16:54:33,589+0530 [16840 39] com.newrelic INFO: Agent 16840@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T16:54:33,590+0530 [16840 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T16:54:33,594+0530 [16840 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:54:33,594+0530 [16840 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:54:33,594+0530 [16840 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:54:33,598+0530 [16840 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:54:33,598+0530 [16840 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:54:33,598+0530 [16840 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:54:33,602+0530 [16840 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T16:54:33,602+0530 [16840 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T16:54:33,602+0530 [16840 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T16:54:33,609+0530 [16840 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T16:54:33,609+0530 [16840 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:54:33,609+0530 [16840 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T16:54:34,685+0530 [16840 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T16:54:34,685+0530 [16840 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T16:54:34,686+0530 [16840 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T17:29:30,507+0530 [16840 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T17:30:44,506+0530 [12884 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T17:30:44,507+0530 [12884 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T17:30:44,507+0530 [12884 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T17:30:44,507+0530 [12884 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T17:30:44,507+0530 [12884 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T17:30:44,507+0530 [12884 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T17:30:45,763+0530 [12884 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T17:30:48,986+0530 [12884 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T17:30:48,994+0530 [12884 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T17:30:49,709+0530 [12884 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T17:30:50,040+0530 [12884 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T17:30:50,054+0530 [12884 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T17:30:50,055+0530 [12884 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T17:30:50,056+0530 [12884 1] com.newrelic INFO: Premain startup complete in 7,190ms
+2026-01-16T17:30:50,060+0530 [12884 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T17:30:58,308+0530 [12884 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T17:31:00,066+0530 [12884 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T17:31:00,068+0530 [12884 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T17:31:01,268+0530 [12884 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T17:31:03,808+0530 [12884 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T17:31:03,808+0530 [12884 39] com.newrelic INFO: Agent run id: BWdO9OOORV3uAHPgo0AH5OZpaij0AAIBAAAnIQEAADJUAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T17:31:03,808+0530 [12884 39] com.newrelic INFO: Agent 12884@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T17:31:03,809+0530 [12884 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T17:31:03,811+0530 [12884 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T17:31:03,811+0530 [12884 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T17:31:03,811+0530 [12884 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T17:31:03,814+0530 [12884 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T17:31:03,815+0530 [12884 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:31:03,815+0530 [12884 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:31:03,817+0530 [12884 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T17:31:03,817+0530 [12884 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T17:31:03,818+0530 [12884 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T17:31:03,823+0530 [12884 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T17:31:03,823+0530 [12884 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:31:03,824+0530 [12884 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:31:04,419+0530 [12884 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T17:31:04,420+0530 [12884 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T17:31:04,420+0530 [12884 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T17:32:47,061+0530 [12884 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-16T17:32:54,476+0530 [13788 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-16T17:32:54,477+0530 [13788 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-16T17:32:54,477+0530 [13788 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-16T17:32:54,477+0530 [13788 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-16T17:32:54,477+0530 [13788 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-16T17:32:54,477+0530 [13788 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-16T17:32:55,903+0530 [13788 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-16T17:32:58,495+0530 [13788 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-16T17:32:58,503+0530 [13788 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-16T17:32:59,328+0530 [13788 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-16T17:32:59,681+0530 [13788 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-16T17:32:59,690+0530 [13788 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-16T17:32:59,690+0530 [13788 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-16T17:32:59,690+0530 [13788 1] com.newrelic INFO: Premain startup complete in 6,944ms
+2026-01-16T17:32:59,694+0530 [13788 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-16T17:33:07,869+0530 [13788 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-16T17:33:14,700+0530 [13788 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-16T17:33:14,704+0530 [13788 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T17:33:16,613+0530 [13788 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-16T17:33:17,908+0530 [13788 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-16T17:33:17,908+0530 [13788 39] com.newrelic INFO: Agent run id: BeXZffTqGwybAHPgo0AH5OZpailsAAIBAAAnIQEAADXcAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-16T17:33:17,909+0530 [13788 39] com.newrelic INFO: Agent 13788@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-16T17:33:17,909+0530 [13788 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-16T17:33:17,912+0530 [13788 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T17:33:17,912+0530 [13788 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T17:33:17,912+0530 [13788 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T17:33:17,916+0530 [13788 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T17:33:17,916+0530 [13788 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:33:17,916+0530 [13788 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:33:17,919+0530 [13788 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-16T17:33:17,919+0530 [13788 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-16T17:33:17,919+0530 [13788 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-16T17:33:17,924+0530 [13788 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-16T17:33:17,924+0530 [13788 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:33:17,924+0530 [13788 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-16T17:33:18,505+0530 [13788 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-16T17:33:18,506+0530 [13788 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-16T17:33:18,506+0530 [13788 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-16T19:51:05,789+0530 [13788 62] com.newrelic ERROR: Remote get_agent_commands call failed : java.net.UnknownHostException: No such host is known (collector.newrelic.com).
+2026-01-16T19:51:05,806+0530 [13788 62] com.newrelic ERROR: Remote metric_data call failed : java.net.UnknownHostException: collector.newrelic.com.
+2026-01-16T19:51:05,807+0530 [13788 62] com.newrelic INFO: An unexpected error occurred sending metric data to New Relic. Please file a support ticket once you have seen several of these messages in a short period of time: java.net.UnknownHostException: collector.newrelic.com
+2026-01-16T19:52:44,061+0530 [13788 62] com.newrelic INFO: Successfully reconnected to the New Relic data service.
+2026-01-17T00:45:42,642+0530 [71948 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-17T00:45:42,644+0530 [71948 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-17T00:45:42,644+0530 [71948 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-17T00:45:42,644+0530 [71948 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-17T00:45:42,644+0530 [71948 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.16
+2026-01-17T00:45:42,644+0530 [71948 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-17T00:45:44,166+0530 [71948 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-17T00:45:47,035+0530 [71948 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-17T00:45:47,046+0530 [71948 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-17T00:45:47,764+0530 [71948 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-17T00:45:48,133+0530 [71948 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-17T00:45:48,141+0530 [71948 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-17T00:45:48,142+0530 [71948 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-17T00:45:48,143+0530 [71948 1] com.newrelic INFO: Premain startup complete in 7,187ms
+2026-01-17T00:45:48,147+0530 [71948 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-17T00:45:59,003+0530 [71948 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-17T00:46:13,210+0530 [71948 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-17T00:46:13,216+0530 [71948 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T00:46:14,705+0530 [71948 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-17T00:46:16,740+0530 [71948 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-17T00:46:16,741+0530 [71948 39] com.newrelic INFO: Agent run id: BR62ZHPcfBcKAHPgo0AH5OZpao7oAAIBAAAnIQEAARkMAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-17T00:46:16,742+0530 [71948 39] com.newrelic INFO: Agent 71948@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-17T00:46:16,744+0530 [71948 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-17T00:46:16,747+0530 [71948 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T00:46:16,748+0530 [71948 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T00:46:16,748+0530 [71948 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T00:46:16,752+0530 [71948 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T00:46:16,752+0530 [71948 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T00:46:16,752+0530 [71948 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T00:46:16,911+0530 [71948 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T00:46:16,913+0530 [71948 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T00:46:16,913+0530 [71948 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T00:46:16,924+0530 [71948 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T00:46:16,924+0530 [71948 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T00:46:16,924+0530 [71948 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T00:46:17,463+0530 [71948 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-17T00:46:17,464+0530 [71948 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-17T00:46:17,464+0530 [71948 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T12:00:01,311+0530 [71948 66] com.newrelic ERROR: A socket exception was encountered while sending data to New Relic (java.net.SocketException: Connection reset). Please check your network / proxy settings.
+2026-01-17T13:15:17,033+0530 [71948 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-17T13:18:24,486+0530 [36668 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-17T13:18:24,486+0530 [36668 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-17T13:18:24,487+0530 [36668 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-17T13:18:24,487+0530 [36668 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-17T13:18:24,489+0530 [36668 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-17T13:18:24,489+0530 [36668 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-17T13:18:25,726+0530 [36668 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-17T13:18:29,283+0530 [36668 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-17T13:18:29,300+0530 [36668 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-17T13:18:30,074+0530 [36668 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-17T13:18:30,456+0530 [36668 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-17T13:18:30,469+0530 [36668 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-17T13:18:30,469+0530 [36668 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-17T13:18:30,470+0530 [36668 1] com.newrelic INFO: Premain startup complete in 7,556ms
+2026-01-17T13:18:30,493+0530 [36668 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-17T13:18:40,667+0530 [36668 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-17T13:18:50,499+0530 [36668 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-17T13:18:50,506+0530 [36668 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T13:18:52,376+0530 [36668 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-17T13:18:53,928+0530 [36668 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-17T13:18:53,929+0530 [36668 39] com.newrelic INFO: Agent run id: BZ1zofuB3gDlAHPgo0AH5OZpaz8oAAIBAAAnIQEAAI88AgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-17T13:18:53,929+0530 [36668 39] com.newrelic INFO: Agent 36668@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-17T13:18:53,933+0530 [36668 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-17T13:18:53,937+0530 [36668 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T13:18:53,937+0530 [36668 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T13:18:53,937+0530 [36668 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T13:18:53,940+0530 [36668 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T13:18:53,940+0530 [36668 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:18:53,940+0530 [36668 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:18:53,942+0530 [36668 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T13:18:53,943+0530 [36668 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T13:18:53,943+0530 [36668 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T13:18:53,964+0530 [36668 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T13:18:53,964+0530 [36668 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:18:53,964+0530 [36668 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:18:54,476+0530 [36668 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-17T13:18:54,476+0530 [36668 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-17T13:18:54,477+0530 [36668 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T13:23:25,464+0530 [36668 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-17T13:23:38,180+0530 [7524 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-17T13:23:38,180+0530 [7524 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-17T13:23:38,180+0530 [7524 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-17T13:23:38,180+0530 [7524 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-17T13:23:38,181+0530 [7524 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-17T13:23:38,181+0530 [7524 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-17T13:23:39,553+0530 [7524 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-17T13:23:42,089+0530 [7524 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-17T13:23:42,097+0530 [7524 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-17T13:23:42,811+0530 [7524 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-17T13:23:43,133+0530 [7524 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-17T13:23:43,143+0530 [7524 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-17T13:23:43,144+0530 [7524 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-17T13:23:43,144+0530 [7524 1] com.newrelic INFO: Premain startup complete in 6,310ms
+2026-01-17T13:23:43,149+0530 [7524 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-17T13:23:52,394+0530 [7524 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-17T13:24:03,190+0530 [7524 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-17T13:24:03,194+0530 [7524 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T13:24:04,933+0530 [7524 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-17T13:24:06,683+0530 [7524 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-17T13:24:06,683+0530 [7524 39] com.newrelic INFO: Agent run id: BZXhWeCD5QZsAHPgo0AH5OZpa0CQAAIBAAAnIQEAAB1kAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-17T13:24:06,684+0530 [7524 39] com.newrelic INFO: Agent 7524@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-17T13:24:06,684+0530 [7524 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-17T13:24:06,687+0530 [7524 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T13:24:06,687+0530 [7524 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T13:24:06,687+0530 [7524 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T13:24:06,689+0530 [7524 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T13:24:06,690+0530 [7524 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:24:06,690+0530 [7524 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:24:06,694+0530 [7524 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T13:24:06,694+0530 [7524 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T13:24:06,694+0530 [7524 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T13:24:06,699+0530 [7524 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T13:24:06,699+0530 [7524 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:24:06,699+0530 [7524 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:24:07,216+0530 [7524 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-17T13:24:07,217+0530 [7524 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-17T13:24:07,217+0530 [7524 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T13:29:25,498+0530 [7524 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-17T13:30:03,898+0530 [69488 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-17T13:30:03,899+0530 [69488 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-17T13:30:03,899+0530 [69488 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-17T13:30:03,899+0530 [69488 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-17T13:30:03,899+0530 [69488 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-17T13:30:03,899+0530 [69488 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-17T13:30:04,984+0530 [69488 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-17T13:30:08,089+0530 [69488 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-17T13:30:08,099+0530 [69488 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-17T13:30:08,845+0530 [69488 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-17T13:30:09,187+0530 [69488 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-17T13:30:09,204+0530 [69488 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-17T13:30:09,204+0530 [69488 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-17T13:30:09,205+0530 [69488 1] com.newrelic INFO: Premain startup complete in 6,668ms
+2026-01-17T13:30:09,209+0530 [69488 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-17T13:30:21,710+0530 [69488 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-17T13:30:34,276+0530 [69488 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-17T13:30:34,278+0530 [69488 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T13:30:36,330+0530 [69488 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-17T13:30:38,516+0530 [69488 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-17T13:30:38,516+0530 [69488 39] com.newrelic INFO: Agent run id: BRyEvU-df5p5AHPgo0AH5OZpa0H4AAIBAAAnIQEAAQ9wAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-17T13:30:38,517+0530 [69488 39] com.newrelic INFO: Agent 69488@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-17T13:30:38,517+0530 [69488 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-17T13:30:38,520+0530 [69488 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T13:30:38,520+0530 [69488 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T13:30:38,520+0530 [69488 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T13:30:38,522+0530 [69488 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T13:30:38,523+0530 [69488 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:30:38,523+0530 [69488 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:30:38,527+0530 [69488 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T13:30:38,527+0530 [69488 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T13:30:38,527+0530 [69488 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T13:30:38,532+0530 [69488 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T13:30:38,532+0530 [69488 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:30:38,532+0530 [69488 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T13:30:39,049+0530 [69488 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-17T13:30:39,050+0530 [69488 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-17T13:30:39,050+0530 [69488 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T18:47:06,868+0530 [69488 66] com.newrelic ERROR: A socket exception was encountered while sending data to New Relic (java.net.SocketException: Connection reset). Please check your network / proxy settings.
+2026-01-17T19:15:19,599+0530 [69488 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-17T19:42:41,802+0530 [68396 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-17T19:42:41,804+0530 [68396 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-17T19:42:41,805+0530 [68396 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-17T19:42:41,805+0530 [68396 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-17T19:42:41,805+0530 [68396 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-17T19:42:41,805+0530 [68396 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-17T19:42:43,563+0530 [68396 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-17T19:42:48,348+0530 [68396 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-17T19:42:48,370+0530 [68396 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-17T19:42:50,004+0530 [68396 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-17T19:42:50,692+0530 [68396 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-17T19:42:50,706+0530 [68396 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-17T19:42:50,706+0530 [68396 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-17T19:42:50,708+0530 [68396 1] com.newrelic INFO: Premain startup complete in 12,407ms
+2026-01-17T19:42:50,712+0530 [68396 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-17T19:43:11,196+0530 [68396 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-17T19:43:30,835+0530 [68396 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-17T19:43:30,848+0530 [68396 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-17T19:43:33,413+0530 [68396 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-17T19:43:35,273+0530 [68396 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-17T19:43:35,273+0530 [68396 39] com.newrelic INFO: Agent run id: BVFc2A6Iqdt_AHPgo0AH5OZpa5lkAAIBAAAnIQEAAQssAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-17T19:43:35,274+0530 [68396 39] com.newrelic INFO: Agent 68396@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-17T19:43:35,275+0530 [68396 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-17T19:43:35,279+0530 [68396 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T19:43:35,280+0530 [68396 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T19:43:35,280+0530 [68396 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T19:43:35,284+0530 [68396 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T19:43:35,284+0530 [68396 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T19:43:35,284+0530 [68396 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T19:43:35,289+0530 [68396 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-17T19:43:35,290+0530 [68396 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-17T19:43:35,290+0530 [68396 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-17T19:43:35,300+0530 [68396 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-17T19:43:35,300+0530 [68396 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T19:43:35,301+0530 [68396 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-17T19:43:35,846+0530 [68396 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-17T19:43:35,847+0530 [68396 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-17T19:43:35,849+0530 [68396 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T01:09:42,889+0530 [68396 65] com.newrelic ERROR: Remote metric_data call failed : com.newrelic.agent.ForceRestartException: .
+2026-01-19T01:09:42,893+0530 [68396 65] com.newrelic WARN: Received a ForceRestartException: com.newrelic.agent.ForceRestartException: . The agent will attempt to reconnect for data reporting. If this message continues, please contact support via https://support.newrelic.com/.
+2026-01-19T01:09:43,990+0530 [68396 65] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T01:09:43,994+0530 [68396 65] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T01:09:45,407+0530 [68396 65] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T01:09:46,802+0530 [68396 65] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T01:09:46,803+0530 [68396 65] com.newrelic INFO: Agent run id: Bc_htHjGA3b0AHPgo0AH5OZpbTdMAAIBAAAnIQEAAQssAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T01:09:46,804+0530 [68396 65] com.newrelic INFO: Agent 68396@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T01:09:46,805+0530 [68396 65] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T01:09:46,806+0530 [68396 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T01:09:46,806+0530 [68396 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T01:09:46,806+0530 [68396 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T01:09:46,809+0530 [68396 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T01:09:46,809+0530 [68396 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T01:09:46,809+0530 [68396 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T01:09:46,811+0530 [68396 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T01:09:46,811+0530 [68396 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T01:09:46,811+0530 [68396 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T01:09:46,813+0530 [68396 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T01:09:46,813+0530 [68396 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T01:09:46,813+0530 [68396 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T01:09:46,821+0530 [68396 65] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T01:09:46,821+0530 [68396 65] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T09:37:29,653+0530 [68396 66] com.newrelic ERROR: A socket exception was encountered while sending data to New Relic (java.net.SocketException: Connection reset). Please check your network / proxy settings.
+2026-01-19T11:48:25,834+0530 [68396 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T11:50:38,378+0530 [35580 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T11:50:38,379+0530 [35580 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T11:50:38,379+0530 [35580 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T11:50:38,380+0530 [35580 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T11:50:38,380+0530 [35580 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-19T11:50:38,380+0530 [35580 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T11:50:39,652+0530 [35580 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T11:50:42,007+0530 [35580 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T11:50:42,017+0530 [35580 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T11:50:42,726+0530 [35580 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T11:50:43,099+0530 [35580 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T11:50:43,107+0530 [35580 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T11:50:43,107+0530 [35580 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T11:50:43,108+0530 [35580 1] com.newrelic INFO: Premain startup complete in 6,388ms
+2026-01-19T11:50:43,112+0530 [35580 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T11:50:52,004+0530 [35580 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T11:51:03,148+0530 [35580 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T11:51:03,150+0530 [35580 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T11:51:05,208+0530 [35580 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T11:51:06,863+0530 [35580 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T11:51:06,863+0530 [35580 39] com.newrelic INFO: Agent run id: BYSwk6LUypQIAHPgo0AH5OZpbc3EAAIBAAAnIQEAAIr8AgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T11:51:06,863+0530 [35580 39] com.newrelic INFO: Agent 35580@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T11:51:06,864+0530 [35580 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T11:51:06,866+0530 [35580 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T11:51:06,866+0530 [35580 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T11:51:06,866+0530 [35580 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T11:51:06,869+0530 [35580 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T11:51:06,869+0530 [35580 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T11:51:06,869+0530 [35580 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T11:51:06,872+0530 [35580 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T11:51:06,872+0530 [35580 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T11:51:06,872+0530 [35580 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T11:51:06,882+0530 [35580 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T11:51:06,882+0530 [35580 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T11:51:06,883+0530 [35580 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T11:51:08,329+0530 [35580 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T11:51:08,330+0530 [35580 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T11:51:08,331+0530 [35580 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:31:51,041+0530 [35580 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T12:32:09,274+0530 [73764 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T12:32:09,274+0530 [73764 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T12:32:09,274+0530 [73764 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T12:32:09,274+0530 [73764 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T12:32:09,275+0530 [73764 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-19T12:32:09,275+0530 [73764 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T12:32:10,443+0530 [73764 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T12:32:13,952+0530 [73764 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T12:32:13,965+0530 [73764 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T12:32:14,581+0530 [73764 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T12:32:14,949+0530 [73764 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T12:32:14,958+0530 [73764 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T12:32:14,959+0530 [73764 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T12:32:14,960+0530 [73764 1] com.newrelic INFO: Premain startup complete in 7,384ms
+2026-01-19T12:32:14,965+0530 [73764 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T12:32:25,134+0530 [73764 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T12:32:35,001+0530 [73764 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T12:32:35,006+0530 [73764 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:32:36,643+0530 [73764 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T12:32:38,739+0530 [73764 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T12:32:38,739+0530 [73764 39] com.newrelic INFO: Agent run id: BfcPMB25MXQbAHPgo0AH5OZpbddgAAIBAAAnIQEAASAkAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T12:32:38,739+0530 [73764 39] com.newrelic INFO: Agent 73764@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T12:32:38,740+0530 [73764 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T12:32:38,742+0530 [73764 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:32:38,742+0530 [73764 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:32:38,742+0530 [73764 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:32:38,744+0530 [73764 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:32:38,744+0530 [73764 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:32:38,744+0530 [73764 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:32:38,747+0530 [73764 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:32:38,747+0530 [73764 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:32:38,747+0530 [73764 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:32:38,772+0530 [73764 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:32:38,772+0530 [73764 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:32:38,772+0530 [73764 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:32:39,268+0530 [73764 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T12:32:39,268+0530 [73764 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T12:32:39,269+0530 [73764 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:36:18,024+0530 [73764 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T12:38:49,731+0530 [67052 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T12:38:49,732+0530 [67052 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T12:38:49,732+0530 [67052 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T12:38:49,733+0530 [67052 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T12:38:49,733+0530 [67052 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-19T12:38:49,733+0530 [67052 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T12:38:56,712+0530 [67052 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T12:39:18,000+0530 [67052 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T12:39:18,109+0530 [67052 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T12:39:24,121+0530 [67052 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T12:39:28,108+0530 [67052 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T12:39:28,117+0530 [67052 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T12:39:28,117+0530 [67052 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T12:39:28,118+0530 [67052 1] com.newrelic INFO: Premain startup complete in 46,415ms
+2026-01-19T12:39:28,121+0530 [67052 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T12:39:46,985+0530 [67052 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T12:40:03,387+0530 [67052 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T12:40:03,396+0530 [67052 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:40:04,842+0530 [67052 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T12:40:05,465+0530 [67052 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T12:40:05,465+0530 [67052 39] com.newrelic INFO: Agent run id: BeZ4jbiahqWvAHPgo0AH5OZpbdlAAAIBAAAnIQEAAQXsAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T12:40:05,466+0530 [67052 39] com.newrelic INFO: Agent 67052@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T12:40:05,467+0530 [67052 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T12:40:05,471+0530 [67052 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:40:05,471+0530 [67052 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:40:05,471+0530 [67052 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:40:05,473+0530 [67052 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:40:05,473+0530 [67052 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:40:05,473+0530 [67052 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:40:05,476+0530 [67052 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:40:05,476+0530 [67052 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:40:05,476+0530 [67052 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:40:05,479+0530 [67052 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:40:05,480+0530 [67052 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:40:05,480+0530 [67052 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:40:07,805+0530 [67052 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T12:40:07,806+0530 [67052 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T12:40:07,807+0530 [67052 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:53:49,077+0530 [67052 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T12:54:43,777+0530 [29520 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T12:54:43,778+0530 [29520 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T12:54:43,778+0530 [29520 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T12:54:43,778+0530 [29520 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T12:54:43,778+0530 [29520 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-19T12:54:43,779+0530 [29520 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T12:54:44,873+0530 [29520 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T12:54:47,448+0530 [29520 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T12:54:47,456+0530 [29520 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T12:54:48,148+0530 [29520 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T12:54:48,514+0530 [29520 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T12:54:48,525+0530 [29520 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T12:54:48,525+0530 [29520 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T12:54:48,525+0530 [29520 1] com.newrelic INFO: Premain startup complete in 6,145ms
+2026-01-19T12:54:48,531+0530 [29520 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T12:54:57,673+0530 [29520 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T12:55:08,567+0530 [29520 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T12:55:08,571+0530 [29520 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:55:10,164+0530 [29520 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T12:55:11,652+0530 [29520 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T12:55:11,652+0530 [29520 39] com.newrelic INFO: Agent run id: BdwMLgPg6X-FAHPgo0AH5OZpbdzEAAIBAAAnIQEAAHNQAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T12:55:11,652+0530 [29520 39] com.newrelic INFO: Agent 29520@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T12:55:11,653+0530 [29520 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T12:55:11,655+0530 [29520 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:55:11,655+0530 [29520 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:55:11,655+0530 [29520 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:55:11,658+0530 [29520 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:55:11,658+0530 [29520 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:55:11,658+0530 [29520 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:55:11,661+0530 [29520 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:55:11,661+0530 [29520 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:55:11,661+0530 [29520 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:55:11,675+0530 [29520 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:55:11,675+0530 [29520 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:55:11,675+0530 [29520 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:55:12,190+0530 [29520 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T12:55:12,190+0530 [29520 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T12:55:12,190+0530 [29520 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:57:50,422+0530 [29520 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T12:58:04,717+0530 [31672 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T12:58:04,718+0530 [31672 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T12:58:04,718+0530 [31672 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T12:58:04,718+0530 [31672 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T12:58:04,718+0530 [31672 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-19T12:58:04,718+0530 [31672 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T12:58:05,839+0530 [31672 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T12:58:08,395+0530 [31672 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T12:58:08,402+0530 [31672 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T12:58:09,030+0530 [31672 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T12:58:09,341+0530 [31672 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T12:58:09,350+0530 [31672 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T12:58:09,350+0530 [31672 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T12:58:09,350+0530 [31672 1] com.newrelic INFO: Premain startup complete in 6,117ms
+2026-01-19T12:58:09,355+0530 [31672 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T12:58:18,261+0530 [31672 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T12:58:29,501+0530 [31672 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T12:58:29,506+0530 [31672 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T12:58:31,858+0530 [31672 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T12:58:34,138+0530 [31672 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T12:58:34,139+0530 [31672 39] com.newrelic INFO: Agent run id: BY9NbdDBV17CAHPgo0AH5OZpbd14AAIBAAAnIQEAAHu4AgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T12:58:34,139+0530 [31672 39] com.newrelic INFO: Agent 31672@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T12:58:34,140+0530 [31672 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T12:58:34,143+0530 [31672 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:58:34,143+0530 [31672 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:58:34,143+0530 [31672 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:58:34,145+0530 [31672 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:58:34,147+0530 [31672 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:58:34,147+0530 [31672 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:58:34,150+0530 [31672 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T12:58:34,151+0530 [31672 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T12:58:34,151+0530 [31672 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T12:58:34,155+0530 [31672 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T12:58:34,155+0530 [31672 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:58:34,156+0530 [31672 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T12:58:34,820+0530 [31672 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T12:58:34,821+0530 [31672 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T12:58:34,821+0530 [31672 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T14:29:40,091+0530 [13824 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T14:29:40,096+0530 [13824 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T14:29:40,097+0530 [13824 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T14:29:40,097+0530 [13824 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T14:29:40,097+0530 [13824 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-19T14:29:40,097+0530 [13824 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T14:29:43,132+0530 [13824 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T14:29:52,483+0530 [13824 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T14:29:52,496+0530 [13824 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T14:29:53,925+0530 [13824 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T14:29:54,774+0530 [13824 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T14:29:54,785+0530 [13824 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T14:29:54,785+0530 [13824 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T14:29:54,785+0530 [13824 1] com.newrelic INFO: Premain startup complete in 23,540ms
+2026-01-19T14:29:54,792+0530 [13824 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T14:30:23,085+0530 [13824 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T14:30:52,881+0530 [13824 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T14:30:52,890+0530 [13824 15] com.newrelic.agent.core.CoreServiceImpl INFO: New Relic Agent has shutdown
+2026-01-19T14:41:31,408+0530 [6744 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T14:41:31,409+0530 [6744 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T14:41:31,409+0530 [6744 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T14:41:31,409+0530 [6744 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T14:41:31,409+0530 [6744 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-19T14:41:31,409+0530 [6744 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T14:41:32,540+0530 [6744 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T14:41:35,688+0530 [6744 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T14:41:35,695+0530 [6744 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T14:41:36,371+0530 [6744 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T14:41:36,715+0530 [6744 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T14:41:36,723+0530 [6744 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T14:41:36,723+0530 [6744 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T14:41:36,724+0530 [6744 1] com.newrelic INFO: Premain startup complete in 6,826ms
+2026-01-19T14:41:36,727+0530 [6744 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T14:41:46,771+0530 [6744 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T14:41:56,785+0530 [6744 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T14:41:56,787+0530 [6744 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T14:41:57,703+0530 [6744 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T14:41:59,146+0530 [6744 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T14:41:59,146+0530 [6744 39] com.newrelic INFO: Agent run id: BZfR5KDHN8BkAHPgo0AH5OZpbfWcAAIBAAAnIQEAABpYAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T14:41:59,146+0530 [6744 39] com.newrelic INFO: Agent 6744@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T14:41:59,147+0530 [6744 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T14:41:59,150+0530 [6744 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T14:41:59,150+0530 [6744 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T14:41:59,150+0530 [6744 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T14:41:59,152+0530 [6744 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T14:41:59,153+0530 [6744 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T14:41:59,153+0530 [6744 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T14:41:59,155+0530 [6744 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T14:41:59,155+0530 [6744 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T14:41:59,157+0530 [6744 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T14:41:59,161+0530 [6744 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T14:41:59,161+0530 [6744 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T14:41:59,161+0530 [6744 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T14:41:59,664+0530 [6744 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T14:41:59,665+0530 [6744 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T14:41:59,665+0530 [6744 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T15:34:47,642+0530 [14200 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T15:34:47,643+0530 [14200 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T15:34:47,643+0530 [14200 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T15:34:47,644+0530 [14200 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T15:34:47,644+0530 [14200 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-19T15:34:47,644+0530 [14200 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T15:34:48,992+0530 [14200 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T15:34:52,456+0530 [14200 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T15:34:52,467+0530 [14200 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T15:34:53,392+0530 [14200 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T15:34:53,726+0530 [14200 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T15:34:53,734+0530 [14200 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T15:34:53,734+0530 [14200 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T15:34:53,735+0530 [14200 1] com.newrelic INFO: Premain startup complete in 7,939ms
+2026-01-19T15:34:53,739+0530 [14200 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T15:35:03,261+0530 [14200 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T15:35:13,776+0530 [14200 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T15:35:13,776+0530 [14200 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T15:35:15,224+0530 [14200 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T15:35:15,867+0530 [14200 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T15:35:15,868+0530 [14200 39] com.newrelic INFO: Agent run id: BVEi6DX-aBVNAHPgo0AH5OZpbgJEAAIBAAAnIQEAADd4AgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T15:35:15,868+0530 [14200 39] com.newrelic INFO: Agent 14200@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T15:35:15,871+0530 [14200 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T15:35:15,874+0530 [14200 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T15:35:15,874+0530 [14200 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T15:35:15,874+0530 [14200 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T15:35:15,877+0530 [14200 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T15:35:15,877+0530 [14200 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T15:35:15,877+0530 [14200 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T15:35:15,882+0530 [14200 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T15:35:15,882+0530 [14200 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T15:35:15,883+0530 [14200 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T15:35:15,888+0530 [14200 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T15:35:15,888+0530 [14200 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T15:35:15,888+0530 [14200 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T15:35:16,764+0530 [14200 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T15:35:16,765+0530 [14200 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T15:35:16,766+0530 [14200 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T15:56:46,906+0530 [14200 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T15:59:41,302+0530 [8960 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T15:59:41,303+0530 [8960 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T15:59:41,303+0530 [8960 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T15:59:41,303+0530 [8960 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T15:59:41,303+0530 [8960 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-19T15:59:41,303+0530 [8960 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T15:59:42,486+0530 [8960 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T15:59:45,579+0530 [8960 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T15:59:45,590+0530 [8960 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T15:59:46,484+0530 [8960 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T15:59:46,949+0530 [8960 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T15:59:46,968+0530 [8960 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T15:59:46,968+0530 [8960 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T15:59:46,969+0530 [8960 1] com.newrelic INFO: Premain startup complete in 7,126ms
+2026-01-19T15:59:46,974+0530 [8960 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T15:59:57,407+0530 [8960 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T16:00:12,116+0530 [8960 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T16:00:12,121+0530 [8960 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T16:00:13,160+0530 [8960 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T16:00:14,918+0530 [8960 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T16:00:14,918+0530 [8960 39] com.newrelic INFO: Agent run id: BTjOsHfGDvD-AHPgo0AH5OZpbgggAAIBAAAnIQEAACMAAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T16:00:14,919+0530 [8960 39] com.newrelic INFO: Agent 8960@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T16:00:14,919+0530 [8960 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T16:00:14,921+0530 [8960 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T16:00:14,921+0530 [8960 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T16:00:14,921+0530 [8960 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T16:00:14,924+0530 [8960 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T16:00:14,925+0530 [8960 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:00:14,926+0530 [8960 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:00:14,928+0530 [8960 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T16:00:14,928+0530 [8960 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T16:00:14,929+0530 [8960 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T16:00:14,933+0530 [8960 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T16:00:14,933+0530 [8960 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:00:14,934+0530 [8960 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:00:16,097+0530 [8960 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T16:00:16,098+0530 [8960 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T16:00:16,098+0530 [8960 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T16:07:33,221+0530 [8960 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T16:07:52,676+0530 [2700 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T16:07:52,676+0530 [2700 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T16:07:52,677+0530 [2700 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T16:07:52,677+0530 [2700 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T16:07:52,677+0530 [2700 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-19T16:07:52,677+0530 [2700 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T16:07:54,106+0530 [2700 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T16:07:57,717+0530 [2700 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T16:07:57,760+0530 [2700 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T16:07:58,475+0530 [2700 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T16:07:58,803+0530 [2700 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T16:07:58,813+0530 [2700 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T16:07:58,814+0530 [2700 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T16:07:58,814+0530 [2700 1] com.newrelic INFO: Premain startup complete in 7,518ms
+2026-01-19T16:07:58,818+0530 [2700 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T16:08:09,941+0530 [2700 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T16:08:18,880+0530 [2700 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T16:08:18,882+0530 [2700 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T16:08:20,225+0530 [2700 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T16:08:20,893+0530 [2700 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T16:08:20,893+0530 [2700 39] com.newrelic INFO: Agent run id: BZ5iqwzndf3nAHPgo0AH5OZpbgoAAAIBAAAnIQEAAAqMAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T16:08:20,894+0530 [2700 39] com.newrelic INFO: Agent 2700@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T16:08:20,895+0530 [2700 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T16:08:20,897+0530 [2700 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T16:08:20,897+0530 [2700 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T16:08:20,897+0530 [2700 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T16:08:20,899+0530 [2700 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T16:08:20,900+0530 [2700 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:08:20,900+0530 [2700 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:08:20,903+0530 [2700 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T16:08:20,903+0530 [2700 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T16:08:20,903+0530 [2700 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T16:08:20,910+0530 [2700 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T16:08:20,910+0530 [2700 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:08:20,911+0530 [2700 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T16:08:21,760+0530 [2700 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T16:08:21,760+0530 [2700 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T16:08:21,760+0530 [2700 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T18:04:34,089+0530 [2700 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-19T18:09:07,434+0530 [12432 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-19T18:09:07,435+0530 [12432 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-19T18:09:07,435+0530 [12432 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-19T18:09:07,435+0530 [12432 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-19T18:09:07,435+0530 [12432 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-19T18:09:07,435+0530 [12432 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-19T18:09:08,553+0530 [12432 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-19T18:09:12,563+0530 [12432 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-19T18:09:12,573+0530 [12432 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-19T18:09:14,133+0530 [12432 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-19T18:09:15,125+0530 [12432 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-19T18:09:15,134+0530 [12432 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-19T18:09:15,135+0530 [12432 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@606d8acf
+2026-01-19T18:09:15,135+0530 [12432 1] com.newrelic INFO: Premain startup complete in 9,327ms
+2026-01-19T18:09:15,139+0530 [12432 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-19T18:09:28,644+0530 [12432 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-19T18:09:40,245+0530 [12432 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-19T18:09:40,247+0530 [12432 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-19T18:09:41,521+0530 [12432 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-19T18:09:43,448+0530 [12432 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-19T18:09:43,448+0530 [12432 39] com.newrelic INFO: Agent run id: BXJoa6CJ4iBoAHPgo0AH5OZpbiZcAAIBAAAnIQEAADCQAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-19T18:09:43,449+0530 [12432 39] com.newrelic INFO: Agent 12432@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-19T18:09:43,450+0530 [12432 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-19T18:09:43,452+0530 [12432 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T18:09:43,453+0530 [12432 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T18:09:43,453+0530 [12432 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T18:09:43,456+0530 [12432 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T18:09:43,456+0530 [12432 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T18:09:43,456+0530 [12432 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T18:09:43,459+0530 [12432 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-19T18:09:43,459+0530 [12432 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-19T18:09:43,459+0530 [12432 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-19T18:09:43,464+0530 [12432 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-19T18:09:43,465+0530 [12432 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T18:09:43,465+0530 [12432 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-19T18:09:44,025+0530 [12432 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-19T18:09:44,025+0530 [12432 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-19T18:09:44,026+0530 [12432 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-20T17:53:20,274+0530 [12432 65] com.newrelic ERROR: Remote metric_data call failed : com.newrelic.agent.ForceRestartException: .
+2026-01-20T17:53:20,289+0530 [12432 65] com.newrelic WARN: Received a ForceRestartException: com.newrelic.agent.ForceRestartException: . The agent will attempt to reconnect for data reporting. If this message continues, please contact support via https://support.newrelic.com/.
+2026-01-20T17:53:21,481+0530 [12432 65] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-20T17:53:21,497+0530 [12432 65] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-20T17:53:22,935+0530 [12432 65] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Agent run id: BZVn4A2vY0ejAHPgo0AH5OZpb3QcAAIBAAAnIQEAADCQAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Agent 12432@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-20T17:53:25,072+0530 [12432 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-20T17:53:25,088+0530 [12432 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-20T17:53:25,103+0530 [12432 65] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-20T17:53:25,103+0530 [12432 65] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-22T14:55:43,672+0530 [1312 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-22T14:55:43,672+0530 [1312 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-22T14:55:43,673+0530 [1312 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-22T14:55:43,673+0530 [1312 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-22T14:55:43,674+0530 [1312 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-22T14:55:43,674+0530 [1312 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-22T14:55:46,238+0530 [1312 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-22T14:55:47,651+0530 [1312 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-22T14:55:47,664+0530 [1312 15] com.newrelic.agent.core.CoreServiceImpl INFO: New Relic Agent has shutdown
+2026-01-22T14:56:13,408+0530 [18160 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-22T14:56:13,409+0530 [18160 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-22T14:56:13,410+0530 [18160 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-22T14:56:13,410+0530 [18160 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-22T14:56:13,410+0530 [18160 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-22T14:56:13,410+0530 [18160 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-22T14:56:14,598+0530 [18160 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-22T14:56:19,879+0530 [18160 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-22T14:56:19,892+0530 [18160 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-22T14:56:20,936+0530 [18160 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-22T14:56:21,416+0530 [18160 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-22T14:56:21,426+0530 [18160 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-22T14:56:21,426+0530 [18160 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@61baa894
+2026-01-22T14:56:21,427+0530 [18160 1] com.newrelic INFO: Premain startup complete in 10,264ms
+2026-01-22T14:56:21,431+0530 [18160 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-22T14:56:31,714+0530 [18160 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-22T14:56:51,891+0530 [18160 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-22T14:56:51,893+0530 [18160 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-22T14:56:54,077+0530 [18160 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-22T14:56:55,884+0530 [18160 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-22T14:56:55,884+0530 [18160 39] com.newrelic INFO: Agent run id: BRoHEPXSsobrAHPgo0AH5OZpce2gAAIBAAAnIQEAAEbwAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-22T14:56:55,884+0530 [18160 39] com.newrelic INFO: Agent 18160@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-22T14:56:55,907+0530 [18160 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-22T14:56:55,913+0530 [18160 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-22T14:56:55,914+0530 [18160 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-22T14:56:55,915+0530 [18160 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-22T14:56:55,925+0530 [18160 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-22T14:56:55,925+0530 [18160 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T14:56:55,925+0530 [18160 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T14:56:56,020+0530 [18160 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-22T14:56:56,021+0530 [18160 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-22T14:56:56,021+0530 [18160 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-22T14:56:56,026+0530 [18160 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-22T14:56:56,027+0530 [18160 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T14:56:56,027+0530 [18160 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T14:56:56,539+0530 [18160 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-22T14:56:56,540+0530 [18160 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-22T14:56:56,541+0530 [18160 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-22T17:53:06,127+0530 [14028 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-22T17:53:06,127+0530 [14028 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-22T17:53:06,127+0530 [14028 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-22T17:53:06,127+0530 [14028 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-22T17:53:06,127+0530 [14028 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-22T17:53:06,127+0530 [14028 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-22T17:53:07,503+0530 [14028 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-22T17:53:09,761+0530 [14028 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-22T17:53:09,766+0530 [14028 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-22T17:53:10,177+0530 [14028 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-22T17:53:10,412+0530 [14028 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-22T17:53:10,423+0530 [14028 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-22T17:53:10,423+0530 [14028 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@224aed64
+2026-01-22T17:53:10,423+0530 [14028 1] com.newrelic INFO: Premain startup complete in 6,879ms
+2026-01-22T17:53:10,423+0530 [14028 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-22T17:53:10,443+0530 [14028 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-22T17:53:10,443+0530 [14028 15] com.newrelic.agent.core.CoreServiceImpl INFO: New Relic Agent has shutdown
+2026-01-22T17:58:46,890+0530 [15908 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-22T17:58:46,890+0530 [15908 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-22T17:58:46,890+0530 [15908 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-22T17:58:46,890+0530 [15908 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-22T17:58:46,890+0530 [15908 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-22T17:58:46,890+0530 [15908 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-22T17:58:47,903+0530 [15908 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-22T17:58:50,130+0530 [15908 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-22T17:58:50,145+0530 [15908 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-22T17:58:50,489+0530 [15908 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-22T17:58:50,688+0530 [15908 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-22T17:58:50,696+0530 [15908 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-22T17:58:50,696+0530 [15908 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@224aed64
+2026-01-22T17:58:50,696+0530 [15908 1] com.newrelic INFO: Premain startup complete in 5,395ms
+2026-01-22T17:58:50,698+0530 [15908 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-22T17:58:50,712+0530 [15908 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-22T17:58:50,712+0530 [15908 15] com.newrelic.agent.core.CoreServiceImpl INFO: New Relic Agent has shutdown
+2026-01-22T17:59:53,219+0530 [5932 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-22T17:59:53,219+0530 [5932 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-22T17:59:53,219+0530 [5932 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-22T17:59:53,219+0530 [5932 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-22T17:59:53,219+0530 [5932 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-22T17:59:53,219+0530 [5932 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-22T17:59:54,151+0530 [5932 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-22T17:59:55,931+0530 [5932 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-22T17:59:55,936+0530 [5932 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-22T17:59:56,270+0530 [5932 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-22T17:59:56,456+0530 [5932 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-22T17:59:56,464+0530 [5932 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-22T17:59:56,465+0530 [5932 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@65e579dc
+2026-01-22T17:59:56,465+0530 [5932 1] com.newrelic INFO: Premain startup complete in 4,899ms
+2026-01-22T17:59:56,468+0530 [5932 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-22T18:00:00,506+0530 [5932 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-22T18:00:06,479+0530 [5932 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-22T18:00:06,482+0530 [5932 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-22T18:00:08,269+0530 [5932 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-22T18:00:10,421+0530 [5932 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-22T18:00:10,421+0530 [5932 39] com.newrelic INFO: Agent run id: BUs_vlmuaOuBAHPgo0AH5OZpchjAAAIBAAAnIQEAABcsAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-22T18:00:10,422+0530 [5932 39] com.newrelic INFO: Agent 5932@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-22T18:00:10,422+0530 [5932 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-22T18:00:10,424+0530 [5932 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-22T18:00:10,424+0530 [5932 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-22T18:00:10,424+0530 [5932 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-22T18:00:10,425+0530 [5932 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-22T18:00:10,425+0530 [5932 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T18:00:10,425+0530 [5932 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T18:00:10,428+0530 [5932 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-22T18:00:10,428+0530 [5932 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-22T18:00:10,428+0530 [5932 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-22T18:00:10,431+0530 [5932 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-22T18:00:10,432+0530 [5932 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T18:00:10,432+0530 [5932 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-22T18:00:11,453+0530 [5932 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-22T18:00:11,453+0530 [5932 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-22T18:00:11,454+0530 [5932 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-23T11:32:29,697+0530 [5932 65] com.newrelic ERROR: Remote get_agent_commands call failed : java.net.SocketTimeoutException: Read timed out.
+2026-01-23T15:23:51,295+0530 [5932 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-23T16:45:06,972+0530 [3740 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-23T16:45:06,972+0530 [3740 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-23T16:45:06,973+0530 [3740 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-23T16:45:06,973+0530 [3740 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-23T16:45:06,973+0530 [3740 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-23T16:45:06,973+0530 [3740 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-23T16:45:08,352+0530 [3740 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-23T16:45:11,614+0530 [3740 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-23T16:45:11,620+0530 [3740 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-23T16:45:12,322+0530 [3740 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-23T16:45:12,766+0530 [3740 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-23T16:45:12,786+0530 [3740 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-23T16:45:12,786+0530 [3740 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@65e579dc
+2026-01-23T16:45:12,789+0530 [3740 1] com.newrelic INFO: Premain startup complete in 8,183ms
+2026-01-23T16:45:12,794+0530 [3740 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-23T16:45:21,600+0530 [3740 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-23T16:45:37,823+0530 [3740 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-23T16:45:37,825+0530 [3740 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-23T16:45:39,653+0530 [3740 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-23T16:45:40,741+0530 [3740 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-23T16:45:40,743+0530 [3740 39] com.newrelic INFO: Agent run id: BUHVdZvPLeCmAHPgo0AH5OZpc1isAAIBAAAnIQEAAA6cAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-23T16:45:40,743+0530 [3740 39] com.newrelic INFO: Agent 3740@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-23T16:45:40,744+0530 [3740 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-23T16:45:40,747+0530 [3740 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-23T16:45:40,747+0530 [3740 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-23T16:45:40,747+0530 [3740 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-23T16:45:40,750+0530 [3740 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-23T16:45:40,750+0530 [3740 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T16:45:40,750+0530 [3740 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T16:45:40,753+0530 [3740 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-23T16:45:40,753+0530 [3740 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-23T16:45:40,753+0530 [3740 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-23T16:45:40,758+0530 [3740 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-23T16:45:40,759+0530 [3740 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T16:45:40,759+0530 [3740 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T16:45:41,316+0530 [3740 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-23T16:45:41,316+0530 [3740 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-23T16:45:41,316+0530 [3740 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-23T17:51:20,641+0530 [3740 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-23T17:51:39,302+0530 [11732 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic-demo\newrelic\logs\newrelic_agent.log
+2026-01-23T17:51:39,303+0530 [11732 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-23T17:51:39,303+0530 [11732 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-23T17:51:39,303+0530 [11732 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-23T17:51:39,303+0530 [11732 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-23T17:51:39,304+0530 [11732 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-23T17:51:40,208+0530 [11732 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-23T17:51:42,023+0530 [11732 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-23T17:51:42,030+0530 [11732 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-23T17:51:42,385+0530 [11732 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-23T17:51:42,592+0530 [11732 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic-demo\newrelic\.\newrelic.yml
+2026-01-23T17:51:42,598+0530 [11732 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-23T17:51:42,599+0530 [11732 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@65e579dc
+2026-01-23T17:51:42,599+0530 [11732 1] com.newrelic INFO: Premain startup complete in 4,919ms
+2026-01-23T17:51:42,601+0530 [11732 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-23T17:51:46,697+0530 [11732 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-23T17:51:52,622+0530 [11732 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-23T17:51:52,623+0530 [11732 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-23T17:51:54,090+0530 [11732 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-23T17:51:55,445+0530 [11732 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-23T17:51:55,445+0530 [11732 39] com.newrelic INFO: Agent run id: BcUoPyGXmw9nAHPgo0AH5OZpc2gkAAIBAAAnIQEAAC3UAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-23T17:51:55,445+0530 [11732 39] com.newrelic INFO: Agent 11732@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-23T17:51:55,446+0530 [11732 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-23T17:51:55,448+0530 [11732 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-23T17:51:55,448+0530 [11732 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-23T17:51:55,448+0530 [11732 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-23T17:51:55,449+0530 [11732 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-23T17:51:55,450+0530 [11732 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T17:51:55,450+0530 [11732 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T17:51:55,451+0530 [11732 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-23T17:51:55,451+0530 [11732 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-23T17:51:55,451+0530 [11732 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-23T17:51:55,455+0530 [11732 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-23T17:51:55,455+0530 [11732 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T17:51:55,455+0530 [11732 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-23T17:51:56,428+0530 [11732 39] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-23T17:51:56,429+0530 [11732 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-23T17:51:56,429+0530 [11732 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-24T12:17:07,145+0530 [11732 66] com.newrelic ERROR: A socket exception was encountered while sending data to New Relic (java.net.SocketException: Connection reset). Please check your network / proxy settings.
+2026-01-27T11:03:05,719+0530 [11732 66] com.newrelic ERROR: Remote log_event_data call failed : java.net.UnknownHostException: collector.newrelic.com.
+2026-01-27T11:03:05,720+0530 [11732 65] com.newrelic ERROR: Remote get_agent_commands call failed : java.net.UnknownHostException: No such host is known (collector.newrelic.com).
+2026-01-27T11:03:05,740+0530 [11732 65] com.newrelic ERROR: Remote metric_data call failed : java.net.UnknownHostException: collector.newrelic.com.
+2026-01-27T11:03:05,741+0530 [11732 65] com.newrelic INFO: An unexpected error occurred sending metric data to New Relic. Please file a support ticket once you have seen several of these messages in a short period of time: java.net.UnknownHostException: collector.newrelic.com
+2026-01-27T11:04:02,983+0530 [11732 65] com.newrelic INFO: Successfully reconnected to the New Relic data service.
+2026-01-27T11:05:02,272+0530 [11732 65] com.newrelic ERROR: Remote metric_data call failed : com.newrelic.agent.ForceRestartException: .
+2026-01-27T11:05:02,272+0530 [11732 65] com.newrelic WARN: Received a ForceRestartException: com.newrelic.agent.ForceRestartException: . The agent will attempt to reconnect for data reporting. If this message continues, please contact support via https://support.newrelic.com/.
+2026-01-27T11:05:03,433+0530 [11732 65] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-demo
+2026-01-27T11:05:03,435+0530 [11732 65] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-27T11:05:05,132+0530 [11732 65] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-27T11:05:06,300+0530 [11732 65] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-27T11:05:06,300+0530 [11732 65] com.newrelic INFO: Agent run id: BR48tDj_6waIAHPgo0AH5OZpeE78AAIBAAAnIQEAAC3UAgRADBc2AwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAKcmVsaWMtZGVtbw
+2026-01-27T11:05:06,301+0530 [11732 65] com.newrelic INFO: Agent 11732@DESKTOP-2MTFHUU/relic-demo connected to collector.newrelic.com:443
+2026-01-27T11:05:06,301+0530 [11732 65] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1074534198
+2026-01-27T11:05:06,302+0530 [11732 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-27T11:05:06,302+0530 [11732 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-27T11:05:06,302+0530 [11732 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-27T11:05:06,304+0530 [11732 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-27T11:05:06,304+0530 [11732 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T11:05:06,305+0530 [11732 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T11:05:06,306+0530 [11732 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-27T11:05:06,307+0530 [11732 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-27T11:05:06,307+0530 [11732 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-27T11:05:06,309+0530 [11732 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-27T11:05:06,309+0530 [11732 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T11:05:06,309+0530 [11732 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T11:05:06,830+0530 [11732 65] com.newrelic INFO: Real user monitoring is enabled for application relic-demo. Auto instrumentation is enabled.
+2026-01-27T11:05:06,830+0530 [11732 65] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-27T18:49:40,156+0530 [7916 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic_d\newrelic\logs\newrelic_agent.log
+2026-01-27T18:49:40,156+0530 [7916 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-27T18:49:40,156+0530 [7916 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-27T18:49:40,157+0530 [7916 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-27T18:49:40,157+0530 [7916 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 192.168.1.105
+2026-01-27T18:49:40,157+0530 [7916 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-27T18:49:41,188+0530 [7916 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-27T18:49:43,050+0530 [7916 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-27T18:49:43,056+0530 [7916 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-27T18:49:43,395+0530 [7916 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-27T18:49:43,603+0530 [7916 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic_d\newrelic\.\newrelic.yml
+2026-01-27T18:49:43,608+0530 [7916 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-27T18:49:43,608+0530 [7916 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@65e579dc
+2026-01-27T18:49:43,609+0530 [7916 1] com.newrelic INFO: Premain startup complete in 4,899ms
+2026-01-27T18:49:43,611+0530 [7916 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-27T18:49:47,550+0530 [7916 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-27T18:49:53,619+0530 [7916 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-d
+2026-01-27T18:49:53,621+0530 [7916 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-27T18:49:55,128+0530 [7916 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-27T18:49:56,243+0530 [7916 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-27T18:49:56,243+0530 [7916 39] com.newrelic INFO: Agent run id: BRV1kz-Qd12YAHPgoz31inJpeLu8AAIBAAAnIQEAAB7sAgQ99o6OAwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAHcmVsaWMtZA
+2026-01-27T18:49:56,244+0530 [7916 39] com.newrelic INFO: Agent 7916@DESKTOP-2MTFHUU/relic-d connected to collector.newrelic.com:443
+2026-01-27T18:49:56,245+0530 [7916 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1039568526
+2026-01-27T18:49:56,248+0530 [7916 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-27T18:49:56,248+0530 [7916 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-27T18:49:56,248+0530 [7916 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-27T18:49:56,251+0530 [7916 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-27T18:49:56,252+0530 [7916 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T18:49:56,252+0530 [7916 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T18:49:56,254+0530 [7916 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-27T18:49:56,255+0530 [7916 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-27T18:49:56,255+0530 [7916 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-27T18:49:56,262+0530 [7916 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-27T18:49:56,262+0530 [7916 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T18:49:56,262+0530 [7916 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-27T18:49:56,743+0530 [7916 39] com.newrelic INFO: Real user monitoring is enabled for application relic-d. Auto instrumentation is enabled.
+2026-01-27T18:49:56,743+0530 [7916 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-27T18:49:56,744+0530 [7916 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-28T14:29:53,948+0530 [13100 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic_demo\relic_d\newrelic\logs\newrelic_agent.log
+2026-01-28T14:29:53,950+0530 [13100 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-28T14:29:53,950+0530 [13100 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-28T14:29:53,950+0530 [13100 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-28T14:29:53,950+0530 [13100 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-28T14:29:53,950+0530 [13100 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-28T14:29:54,962+0530 [13100 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-28T14:29:57,002+0530 [13100 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-28T14:29:57,010+0530 [13100 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-28T14:29:57,600+0530 [13100 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-28T14:29:57,801+0530 [13100 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic_demo\relic_d\newrelic\.\newrelic.yml
+2026-01-28T14:29:57,809+0530 [13100 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-28T14:29:57,809+0530 [13100 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@490d6c15
+2026-01-28T14:29:57,810+0530 [13100 1] com.newrelic INFO: Premain startup complete in 5,524ms
+2026-01-28T14:29:57,813+0530 [13100 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-28T14:30:02,698+0530 [13100 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-28T14:30:12,856+0530 [13100 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-d
+2026-01-28T14:30:12,858+0530 [13100 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-28T14:30:14,280+0530 [13100 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-28T14:30:15,672+0530 [13100 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-28T14:30:15,672+0530 [13100 39] com.newrelic INFO: Agent run id: BYV9SBS97s8jAHPgoz31inJpedCIAAIBAAAnIQEAADMsAgQ99o6OAwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAHcmVsaWMtZA
+2026-01-28T14:30:15,672+0530 [13100 39] com.newrelic INFO: Agent 13100@DESKTOP-2MTFHUU/relic-d connected to collector.newrelic.com:443
+2026-01-28T14:30:15,673+0530 [13100 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1039568526
+2026-01-28T14:30:15,675+0530 [13100 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-28T14:30:15,675+0530 [13100 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-28T14:30:15,675+0530 [13100 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-28T14:30:15,676+0530 [13100 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-28T14:30:15,676+0530 [13100 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-28T14:30:15,676+0530 [13100 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-28T14:30:15,678+0530 [13100 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-28T14:30:15,678+0530 [13100 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-28T14:30:15,678+0530 [13100 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-28T14:30:15,680+0530 [13100 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-28T14:30:15,680+0530 [13100 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-28T14:30:15,680+0530 [13100 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-28T14:30:16,648+0530 [13100 39] com.newrelic INFO: Real user monitoring is enabled for application relic-d. Auto instrumentation is enabled.
+2026-01-28T14:30:16,648+0530 [13100 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-28T14:30:16,648+0530 [13100 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-29T12:01:33,605+0530 [13100 66] com.newrelic ERROR: A socket exception was encountered while sending data to New Relic (java.net.SocketException: Connection reset). Please check your network / proxy settings.
+2026-01-29T14:21:20,675+0530 [13100 65] com.newrelic ERROR: Remote metric_data call failed : com.newrelic.agent.ForceRestartException: .
+2026-01-29T14:21:20,677+0530 [13100 65] com.newrelic WARN: Received a ForceRestartException: com.newrelic.agent.ForceRestartException: . The agent will attempt to reconnect for data reporting. If this message continues, please contact support via https://support.newrelic.com/.
+2026-01-29T14:21:21,910+0530 [13100 65] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-d
+2026-01-29T14:21:21,914+0530 [13100 65] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-29T14:21:24,154+0530 [13100 65] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-29T14:21:25,230+0530 [13100 65] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-29T14:21:25,230+0530 [13100 65] com.newrelic INFO: Agent run id: BXDtP1ugXPgkAHPgoz31inJpex_sAAIBAAAnIQEAADMsAgQ99o6OAwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAHcmVsaWMtZA
+2026-01-29T14:21:25,230+0530 [13100 65] com.newrelic INFO: Agent 13100@DESKTOP-2MTFHUU/relic-d connected to collector.newrelic.com:443
+2026-01-29T14:21:25,230+0530 [13100 65] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1039568526
+2026-01-29T14:21:25,238+0530 [13100 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-29T14:21:25,238+0530 [13100 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-29T14:21:25,238+0530 [13100 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-29T14:21:25,242+0530 [13100 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-29T14:21:25,242+0530 [13100 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T14:21:25,242+0530 [13100 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T14:21:25,242+0530 [13100 65] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-29T14:21:25,242+0530 [13100 65] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-29T14:21:25,242+0530 [13100 65] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-29T14:21:25,251+0530 [13100 65] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-29T14:21:25,251+0530 [13100 65] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T14:21:25,251+0530 [13100 65] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T14:21:25,259+0530 [13100 65] com.newrelic INFO: Real user monitoring is enabled for application relic-d. Auto instrumentation is enabled.
+2026-01-29T14:21:25,259+0530 [13100 65] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-29T16:42:25,653+0530 [13100 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-29T17:16:17,235+0530 [2056 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic_demo\relic_d\newrelic\logs\newrelic_agent.log
+2026-01-29T17:16:17,236+0530 [2056 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-29T17:16:17,236+0530 [2056 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-29T17:16:17,237+0530 [2056 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-29T17:16:17,237+0530 [2056 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-29T17:16:17,237+0530 [2056 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-29T17:16:18,549+0530 [2056 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-29T17:16:20,407+0530 [2056 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-29T17:16:20,413+0530 [2056 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-29T17:16:20,920+0530 [2056 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-29T17:16:21,206+0530 [2056 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic_demo\relic_d\newrelic\.\newrelic.yml
+2026-01-29T17:16:21,215+0530 [2056 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-29T17:16:21,215+0530 [2056 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@490d6c15
+2026-01-29T17:16:21,216+0530 [2056 1] com.newrelic INFO: Premain startup complete in 6,114ms
+2026-01-29T17:16:21,219+0530 [2056 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-29T17:16:26,141+0530 [2056 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-29T17:16:36,261+0530 [2056 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-d
+2026-01-29T17:16:36,265+0530 [2056 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-29T17:16:38,250+0530 [2056 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-29T17:16:40,105+0530 [2056 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-29T17:16:40,105+0530 [2056 39] com.newrelic INFO: Agent run id: BUj3u5amHTHTAHPgoz31inJpe0jwAAIBAAAnIQEAAAgIAgQ99o6OAwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAHcmVsaWMtZA
+2026-01-29T17:16:40,106+0530 [2056 39] com.newrelic INFO: Agent 2056@DESKTOP-2MTFHUU/relic-d connected to collector.newrelic.com:443
+2026-01-29T17:16:40,106+0530 [2056 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1039568526
+2026-01-29T17:16:40,108+0530 [2056 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-29T17:16:40,109+0530 [2056 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-29T17:16:40,109+0530 [2056 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-29T17:16:40,110+0530 [2056 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-29T17:16:40,110+0530 [2056 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T17:16:40,110+0530 [2056 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T17:16:40,112+0530 [2056 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-29T17:16:40,112+0530 [2056 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-29T17:16:40,112+0530 [2056 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-29T17:16:40,115+0530 [2056 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-29T17:16:40,115+0530 [2056 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T17:16:40,115+0530 [2056 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-29T17:16:41,717+0530 [2056 39] com.newrelic INFO: Real user monitoring is enabled for application relic-d. Auto instrumentation is enabled.
+2026-01-29T17:16:41,717+0530 [2056 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-29T17:16:41,717+0530 [2056 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-30T12:41:05,405+0530 [2056 15] com.newrelic.agent.core.CoreServiceImpl INFO: JVM is shutting down
+2026-01-30T12:41:36,760+0530 [22480 1] com.newrelic INFO: Writing to New Relic log file: C:\Users\Admin\Desktop\relic_demo\relic_d\newrelic\logs\newrelic_agent.log
+2026-01-30T12:41:36,761+0530 [22480 1] com.newrelic INFO: JRE vendor Oracle Corporation version 17.0.12
+2026-01-30T12:41:36,761+0530 [22480 1] com.newrelic INFO: JVM vendor Oracle Corporation Java HotSpot(TM) 64-Bit Server VM version 17.0.12+8-LTS-286
+2026-01-30T12:41:36,761+0530 [22480 1] com.newrelic INFO: OS Windows 10 version 10.0 arch amd64
+2026-01-30T12:41:36,761+0530 [22480 1] com.newrelic INFO: Agent Host: DESKTOP-2MTFHUU IP: 172.28.208.1
+2026-01-30T12:41:36,761+0530 [22480 1] com.newrelic INFO: New Relic Agent v9.0.0 is initializing...
+2026-01-30T12:41:37,844+0530 [22480 23] com.newrelic INFO: Instrumentation com.newrelic.instrumentation.jdbc-resultset is disabled. Skipping.
+2026-01-30T12:41:39,661+0530 [22480 1] com.newrelic INFO: Started Adaptive Sampler with sampling target 120 and report period 60 seconds.
+2026-01-30T12:41:39,668+0530 [22480 1] com.newrelic.agent.RPMServiceManagerImpl INFO: Configured to connect to New Relic at collector.newrelic.com:443
+2026-01-30T12:41:40,087+0530 [22480 1] com.newrelic INFO: Setting audit_mode to false
+2026-01-30T12:41:40,301+0530 [22480 1] com.newrelic.agent.config.ConfigServiceImpl INFO: Configuration file is C:\Users\Admin\Desktop\relic_demo\relic_d\newrelic\.\newrelic.yml
+2026-01-30T12:41:40,307+0530 [22480 1] com.newrelic INFO: New Relic Agent v9.0.0 has started
+2026-01-30T12:41:40,307+0530 [22480 1] com.newrelic INFO: Agent class loader: com.newrelic.bootstrap.BootstrapAgent$JVMAgentClassLoader@490d6c15
+2026-01-30T12:41:40,308+0530 [22480 1] com.newrelic INFO: Premain startup complete in 5,239ms
+2026-01-30T12:41:40,310+0530 [22480 1] com.newrelic INFO: New Relic Security is completely disabled by one of the user provided config `security.enabled`, `security.agent.enabled` or `high_security`. Not loading security capabilities.
+2026-01-30T12:41:44,822+0530 [22480 1] com.newrelic INFO: Server Info: Apache Tomcat/10.1.17
+2026-01-30T12:41:55,332+0530 [22480 39] com.newrelic INFO: Host name is DESKTOP-2MTFHUU, display host DESKTOP-2MTFHUU for application relic-d
+2026-01-30T12:41:55,334+0530 [22480 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
+2026-01-30T12:41:57,357+0530 [22480 39] com.newrelic INFO: Collector redirection to collector.newrelic.com:443
+2026-01-30T12:41:59,287+0530 [22480 39] com.newrelic INFO: Max payload size is 1,000,000 bytes
+2026-01-30T12:41:59,287+0530 [22480 39] com.newrelic INFO: Agent run id: BeXI0qzwNShxAHPgoz31inJpfFn8AAIBAAAnIQEAAFfQAgQ99o6OAwAFOS4wLjAAD0RFU0tUT1AtMk1URkhVVQAHcmVsaWMtZA
+2026-01-30T12:41:59,287+0530 [22480 39] com.newrelic INFO: Agent 22480@DESKTOP-2MTFHUU/relic-d connected to collector.newrelic.com:443
+2026-01-30T12:41:59,288+0530 [22480 39] com.newrelic INFO: Reporting to: https://rpm.newrelic.com/accounts/7594147/applications/1039568526
+2026-01-30T12:41:59,290+0530 [22480 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-30T12:41:59,290+0530 [22480 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-30T12:41:59,290+0530 [22480 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-30T12:41:59,292+0530 [22480 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-30T12:41:59,292+0530 [22480 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-30T12:41:59,292+0530 [22480 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-30T12:41:59,294+0530 [22480 39] com.newrelic INFO: Using default collector host: collector.newrelic.com
+2026-01-30T12:41:59,294+0530 [22480 39] com.newrelic INFO: Using default metric ingest URI: https://metric-api.newrelic.com/metric/v1
+2026-01-30T12:41:59,294+0530 [22480 39] com.newrelic INFO: Using default event ingest URI: https://insights-collector.newrelic.com/v1/accounts/events
+2026-01-30T12:41:59,297+0530 [22480 39] com.newrelic INFO: The root sampler was configured to use the adaptive sampler type.
+2026-01-30T12:41:59,297+0530 [22480 39] com.newrelic INFO: The remote_parent_sampled sampler was configured to use the adaptive sampler type.
+2026-01-30T12:41:59,297+0530 [22480 39] com.newrelic INFO: The remote_parent_not_sampled sampler was configured to use the adaptive sampler type.
+2026-01-30T12:42:00,560+0530 [22480 39] com.newrelic INFO: Real user monitoring is enabled for application relic-d. Auto instrumentation is enabled.
+2026-01-30T12:42:00,560+0530 [22480 39] com.newrelic INFO: Updating shared Adaptive Sampler sampling target to 120
+2026-01-30T12:42:00,560+0530 [22480 39] com.newrelic INFO: New Relic JFR Monitor is disabled: JFR config has not been enabled in the Java agent.
